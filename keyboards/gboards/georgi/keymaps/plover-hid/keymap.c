@@ -42,9 +42,9 @@
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // Main layer, everything goes through here
     [0] = LAYOUT_georgi(
-    PLV_X1,  PLV_SL,  PLV_TL,  PLV_PL,  PLV_HL,  PLV_STR,       PLV_STR, PLV_FR,  PLV_PR,  PLV_LR,  PLV_TR,  PLV_DR,
-    PLV_X2,  PLV_SL,  PLV_KL,  PLV_WL,  PLV_RL,  PLV_STR,       PLV_STR, PLV_RR,  PLV_BR,  PLV_GR,  PLV_SR,  PLV_ZR,
-                              PLV_NUM,  PLV_A,     PLV_O,         PLV_E,  PLV_U, PLV_NUM
+    PLV_X1,  PLV_S1L,  PLV_TL,  PLV_PL,  PLV_HL,  PLV_STR1,       PLV_STR3, PLV_FR,  PLV_PR,  PLV_LR,  PLV_TR,  PLV_DR,
+    PLV_X2,  PLV_S2L,  PLV_KL,  PLV_WL,  PLV_RL,  PLV_STR2,       PLV_STR4, PLV_RR,  PLV_BR,  PLV_GR,  PLV_SR,  PLV_ZR,
+                              PLV_NUM1,  PLV_A,     PLV_O,         PLV_E,  PLV_U, PLV_NUM2
     )
 };
 // Don't fuck with this, thanks.
